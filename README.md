@@ -49,7 +49,7 @@
 </div>
 <h2> </h2>
 <h3 align="center"> ⚓Set Sail of Programmer: Oct 7th, 2024<br>
-	🚢D+815　🚀TODAY: THU, Dec 31st, 2026
+	🚢D+816　🚀TODAY: FRI, Jan 1st, 2027
 <div align="center">
   <h5>
     <a href="https://www.choongang.co.kr/html/sub03_07_n.php?#kangnam" style="text-decoration: none; color: inherit;">
